@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>УСиПР — Управление строительных и проектных работ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="wp-content/themes/uspr-modern/style.css">
+    <style>
+        .screen-reader-text { border:0; clip:rect(1px,1px,1px,1px); clip-path:inset(50%); height:1px; margin:-1px; overflow:hidden; padding:0; position:absolute; width:1px; }
+        .site-logo img { max-height:65px; width:auto; border-radius:6px; }
+        .preview-badge {
+            background: linear-gradient(90deg, #f39c12, #e67e22);
+            color: #fff; text-align: center;
+            padding: 0.6rem; font-size: 0.85rem; font-family: 'Open Sans', sans-serif;
+        }
+        .preview-badge a { color: #fff; text-decoration: underline; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <div class="preview-badge">
+        Превью темы <strong>USPR Modern</strong> &middot;
+        <a href="wp-content/themes/uspr-modern/">Файлы темы</a>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header" role="banner">
+        <div class="container">
+            <div class="header-inner">
+                <div class="site-branding">
+                    <div class="site-logo">
+                        <img src="https://web.archive.org/web/20240423221701im_/https://uspr-murmansk.ru/wp-content/uploads/2019/03/logo.jpg"
+                             alt="УСиПР" width="75" height="65">
+                    </div>
+                    <div class="site-title">
+                        <a href="/" rel="home">УСиПР</a>
+                        <div class="site-description">Управление строительных и проектных работ</div>
+                    </div>
+                </div>
+
+                <button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false" onclick="toggleMenu()">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="screen-reader-text">Меню</span>
+                </button>
+
+                <nav class="main-navigation" id="site-navigation" role="navigation" aria-label="Основное меню">
+                    <ul id="primary-menu">
+                        <li class="current-menu-item"><a href="/">Наши услуги</a></li>
+                        <li><a href="/sro/">СРО</a>
+                            <ul class="sub-menu">
+                                <li><a href="/sro/prilozheniya-a/">Приложения A</a></li>
+                                <li><a href="/sro/prilozhenie-b/">Приложение B</a></li>
+                                <li><a href="/sro/prilozhenie-c/">Приложение C</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="/kvalifikatsiya/">Квалификация</a></li>
+                        <li><a href="/opyt/">Опыт</a></li>
+                        <li><a href="/kontakty/">Контакты</a></li>
+                        <li><a href="/o_kompanii/">О компании</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Управление строительных и проектных работ</h1>
+            <p>Профессиональные услуги в сфере строительства, проектирования и экспертизы</p>
+        </div>
+    </section>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main id="primary" class="site-content" role="main">
+        <div class="container">
+            <div class="content-area has-sidebar">
+                <article class="entry post-26 page type-page status-publish hentry">
+                    <header class="entry-header">
+                        <h2 class="entry-title">Наши услуги</h2>
+                    </header>
+                    <div class="entry-content">
+                        <p><strong>ООО «УСИПР»</strong> предлагает:</p>
+                        <ul class="services-list">
+                            <li>разработку полного комплекта проектно-сметной документации в строительстве</li>
+                            <li>проведение строительно-технической экспертизы</li>
+                            <li>проведение судебной экспертизы</li>
+                            <li>обследование технического состояния зданий и сооружений</li>
+                            <li>строительный контроль за ведением строительства, капитального ремонта, текущего ремонта всех видов зданий и сооружений</li>
+                            <li>консультации по общим вопросам строительства и отчетной документации</li>
+                            <li>составление смет, актов КС-2, исполнительной строительной документации (журналы, акты, исполнительные схемы, ПОС, ППР)</li>
+                            <li>проведение контроля качества строительных работ</li>
+                            <li>управление строительными работами</li>
+                            <li>выполнение работ по разработке документации и сохранению объектов культурного наследия</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <aside class="sidebar" role="complementary">
+                    <div class="widget widget_media_image">
+                        <h3 class="widget-title">Логотип</h3>
+                        <img width="310" height="269"
+                             src="https://web.archive.org/web/20240423221701im_/https://uspr-murmansk.ru/wp-content/uploads/2019/03/logo.jpg"
+                             class="image wp-image-9 attachment-full size-full"
+                             alt="Логотип УСиПР" loading="lazy"
+                             style="max-width:100%;height:auto;">
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-text">
+                    &copy; 2026 OOO "УСПР"
+                </div>
+                <a href="/feed/" class="rss-link" title="RSS Feed">RSS</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById('site-navigation');
+            var btn = document.querySelector('.menu-toggle');
+            var expanded = btn.getAttribute('aria-expanded') === 'true' ? false : true;
+            btn.setAttribute('aria-expanded', expanded);
+            nav.classList.toggle('toggled');
+        }
+
+        // Close menu on Escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                var nav = document.getElementById('site-navigation');
+                var btn = document.querySelector('.menu-toggle');
+                if (nav.classList.contains('toggled')) {
+                    btn.setAttribute('aria-expanded', 'false');
+                    nav.classList.remove('toggled');
+                    btn.focus();
+                }
+            }
+        });
+
+        // Close menu on outside click
+        document.addEventListener('click', function(e) {
+            var nav = document.getElementById('site-navigation');
+            var btn = document.querySelector('.menu-toggle');
+            if (nav && btn && !nav.contains(e.target) && !btn.contains(e.target)) {
+                if (nav.classList.contains('toggled')) {
+                    btn.setAttribute('aria-expanded', 'false');
+                    nav.classList.remove('toggled');
+                }
+            }
+        });
+    </script>
+</body>
+</html>
